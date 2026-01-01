@@ -95,55 +95,30 @@ export interface SiteConfig {
  * Update these values to customize your portfolio
  */
 export const siteConfig: SiteConfig = {
-  name: "🌻 Bloomfolio",
-  title: "Astro Portfolio Template built with 🌼 DaisyUI",
+  name: "Sahebjot",
+  title: "I'm an engineer and entrepreneur",
   description:
     "A modern, responsive, and customizable portfolio template built with Astro and DaisyUI. Perfect for developers, designers, and creatives to showcase their work and skills.",
   avatar: "../assets/bloomfolio.png",
-  location: "🇧🇷 Brazil",
+  location: "",
   email: "hello@example.com",
   socialLinks: {
-    github: "https://github.com/lauroguedes",
-    linkedin: "https://linkedin.com/in/lauroguedes",
-    twitter: "https://twitter.com/leowg",
-    bluesky: "https://bsky.app/profile/lauroguedes.bsky.social",
-    instagram: "https://instagram.com/lauroguedes.dev",
-    youTube: "https://youtube.com/leowgweb",
-    codetips: "https://codetips.cloud/u/lauroguedes",
+    github: "https://github.com/zereraz",
+    linkedin: "https://linkedin.com/in/sahebjot",
+    twitter: "https://twitter.com/zereraz",
   },
   enableThemeSelector: true,
   extraLinks: {
-    enable: true,
-    links: [
-      {
-        link: "/blog/guides/bloomfolio-complete-guide",
-        icon: Flower2,
-        label: "Bloomfolio Guide",
-      },
-      {
-        link: "/blog/guides/content-collections-guide",
-        icon: BookOpen,
-        label: "Content Guide",
-      },
-      {
-        link: "/blog/guides/markdown-guide",
-        icon: FileText,
-        label: "Markdown Guide",
-      },
-      {
-        link: "https://github.com/lauroguedes/bloomfolio",
-        icon: CodeXml,
-        label: "GitHub Repo",
-      },
-    ],
+    enable: false,
+    links: [],
   },
   sections: {
-    about: true,
-    projects: true,
+    about: false,
+    projects: false,
     blog: true,
-    work: true,
-    education: true,
-    hackathons: true,
-    contact: true,
+    work: false,
+    education: false,
+    hackathons: false,
+    contact: false,
   },
 };

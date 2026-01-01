@@ -12,9 +12,9 @@ import { getEntry, render } from "astro:content";
 import { siteConfig } from "../config";
 import bloomfolioLogo from "../assets/bloomfolio.png";
 
-// Load about content
-const aboutEntry = await getEntry("about", "about");
-const { Content: AboutContent } = await render(aboutEntry);
+// Load about content if enabled
+const aboutEntry = siteConfig.sections.about ? await getEntry("about", "about") : undefined;
+const { Content: AboutContent } = aboutEntry ? await render(aboutEntry) : { Content: () => '' };
 ---
 
 <Layout
